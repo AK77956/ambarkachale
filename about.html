@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Dr. Ambar Kachale | PhD Consultancy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Same Header as Home Page -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap logo-icon"></i>
+                Ambar<span>Kachale</span>
+            </a>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="cta-button">Book Strategy Call</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Page Content -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>My Journey: From Narayangaon to Cambridge</h1>
+            <p>A Path of Research Excellence Against All Odds</p>
+        </div>
+    </section>
+
+    <section class="about-content">
+        <div class="container">
+            <div class="about-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-home"></i></div>
+                    <div class="timeline-content">
+                        <h3>Roots in Narayangaon, Maharashtra</h3>
+                        <p>Born and raised in a small village where access to advanced scientific resources was limited.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-university"></i></div>
+                    <div class="timeline-content">
+                        <h3>University of Pune, India</h3>
+                        <p>Bachelor's and Master's degrees with research on antibiotic production and biofilm formation.</p>
+                    </div>
+                </div>
+                <!-- Add more timeline items from your CV -->
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-microscope"></i></div>
+                    <div class="timeline-content">
+                        <h3>PhD in Czech Republic</h3>
+                        <p>Doctoral research on stop codon reassignment, published in Nature.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="timeline-content">
+                        <h3>Lindau Nobel Laureate Meeting</h3>
+                        <p>Selected among 25 scientists worldwide to present to 40 Nobel Laureates.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="timeline-content">
+                        <h3>Harvard & Cambridge</h3>
+                        <p>Postdoctoral research at Harvard, continuing at Cambridge Department of Biochemistry.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Same Footer as Home Page -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Ambar<span>Kachale</span></div>
+                    <p>Elite PhD admissions and research consultancy.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-envelope"></i> ambar_kachale@fas.harvard.edu</p>
+                    <p><i class="fas fa-university"></i> University of Cambridge</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Dr. Ambar Kachale Consultancy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Same mobile menu script
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+    </script>
+</body>
+</html>

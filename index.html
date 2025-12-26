@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Ambar Kachale | Elite PhD Consultancy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS from your original design will go in style.css */
+        /* We'll create that separately */
+    </style>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap logo-icon"></i>
+                Ambar<span>Kachale</span>
+            </a>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="cta-button">Book Strategy Call</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badges">
+                    <div class="hero-badge nature">
+                        <i class="fas fa-crown"></i> Nature & Science Author
+                    </div>
+                    <div class="hero-badge">
+                        <i class="fas fa-trophy"></i> Lindau Nobel Laureate Meeting
+                    </div>
+                    <div class="hero-badge">
+                        <i class="fas fa-university"></i> Harvard & Cambridge
+                    </div>
+                </div>
+                <h1>From Narayangaon to Cambridge: <span>A Journey of Research Excellence</span></h1>
+                <p>Strategic PhD admissions and research consultancy founded by Dr. Ambar Kachale. From a small village in Maharashtra to Harvard and Cambridge.</p>
+                <div class="hero-buttons">
+                    <a href="services.html" class="cta-button">View Services</a>
+                    <a href="contact.html" class="secondary-button">Book Consultation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials Preview -->
+    <section class="credentials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Elite Academic Credentials</h2>
+                <p>Documented Excellence in Molecular Biology Research</p>
+            </div>
+            <div class="credentials-grid">
+                <div class="cred-card">
+                    <div class="cred-icon"><i class="fas fa-scroll"></i></div>
+                    <h3>PhD in Molecular Biology</h3>
+                    <p>University of South Bohemia & Biology Centre CAS, Czech Republic</p>
+                </div>
+                <div class="cred-card">
+                    <div class="cred-icon"><i class="fas fa-award"></i></div>
+                    <h3>Dean's Award for Best PhD</h3>
+                    <p>University of South Bohemia</p>
+                </div>
+                <div class="cred-card">
+                    <div class="cred-icon"><i class="fas fa-microscope"></i></div>
+                    <h3>Harvard & Cambridge Researcher</h3>
+                    <p>Postdoc at Harvard, Current at Cambridge</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Ambar<span>Kachale</span></div>
+                    <p>Elite PhD admissions and research consultancy.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-envelope"></i> ambar_kachale@fas.harvard.edu</p>
+                    <p><i class="fas fa-university"></i> University of Cambridge</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Dr. Ambar Kachale Consultancy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services & Pricing | Dr. Ambar Kachale</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Same Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap logo-icon"></i>
+                Ambar<span>Kachale</span>
+            </a>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="cta-button">Book Strategy Call</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Services Page Content -->
+    <section class="services-hero">
+        <div class="container">
+            <h1>Premium Consultancy Services</h1>
+            <p>Strategic Investment for Your Research Career Success</p>
+        </div>
+    </section>
+
+    <section class="services-list">
+        <div class="container">
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                <h3>Comprehensive PhD Admissions Mentorship</h3>
+                <div class="price">₹3,00,000</div>
+                <ul>
+                    <li><i class="fas fa-check"></i> Strategic university & supervisor selection</li>
+                    <li><i class="fas fa-check"></i> SOP/CV iterative refinement</li>
+                    <li><i class="fas fa-check"></i> Mock interviews</li>
+                    <li><i class="fas fa-check"></i> 5 coaching sessions</li>
+                </ul>
+                <a href="contact.html" class="cta-button">Enquire Now</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+                <h3>Thesis & Dissertation Writing Review</h3>
+                <div class="price">₹75,000</div>
+                <ul>
+                    <li><i class="fas fa-check"></i> Structural and logical flow analysis</li>
+                    <li><i class="fas fa-check"></i> Scientific argument strengthening</li>
+                    <li><i class="fas fa-check"></i> Publication-ready preparation</li>
+                    <li><i class="fas fa-check"></i> Defense presentation prep</li>
+                </ul>
+                <a href="contact.html" class="cta-button">Learn More</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-pen-fancy"></i></div>
+                <h3>Article Writing & Review Service</h3>
+                <div class="price">₹25,000 <span>/paper</span></div>
+                <ul>
+                    <li><i class="fas fa-check"></i> Manuscript structuring</li>
+                    <li><i class="fas fa-check"></i> Results interpretation</li>
+                    <li><i class="fas fa-check"></i> Response to reviewer comments</li>
+                    <li><i class="fas fa-check"></i> Journal selection strategy</li>
+                </ul>
+                <a href="contact.html" class="cta-button">Discuss Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Same Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Ambar<span>Kachale</span></div>
+                    <p>Elite PhD admissions and research consultancy.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-envelope"></i> ambar_kachale@fas.harvard.edu</p>
+                    <p><i class="fas fa-university"></i> University of Cambridge</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Dr. Ambar Kachale Consultancy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Same mobile menu script
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+    </script>
+</body>
+</html>
